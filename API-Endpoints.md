@@ -35,12 +35,18 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 | Headers | Success | Error |
 | --- | --- | --- |
-| `Authorization:<token>` | `{prediction:`<br/>`  {client_id: <client_id>, prediction: < probability>},`<br/>`status: 1}` | `{status:0, error:"Error message"}`
+| `Authorization:<token>` | `{prediction:`<br/>`  {client_id: <client_id>, shopping_stages: { all_visits: <all_visits>, product_view: <product_view>, add_to_cart: <add_to_cart>, checkout_with_add_to_cart: <checkout_with_add_to_cart>, checkout_without_add_to_cart: <checkout_without_add_to_cart>, transaction: <transaction>}},`<br/>`status: 1}` | `{status:0, error:"Error message"}`
 
 In the above table:
+
 - **<client_id>** is the Google Analytics Client ID (ex. `GAxxxx.xxxx` format);
 - **&lt;token&gt;** is the JWT returned by the `/authorize` endpoint;
-- **&lt;probability&gt;** is a floating point number between 0 and 1 that represents the probability that the respective Client ID will churn. 
+- **&lt;all_visits&gt;** is the probability that the Client ID will navigate on the website, excluding product pages.
+- **&lt;product_view&gt;** is the probability that the Client ID will visualize products.
+- **&lt;add_to_cart&gt;** is the probability that the Client ID will add a product to the cart.
+- **&lt;checkout_with_add_to_cart&gt;** is the probability that the Client ID will add a product to the cart and proceed to checkout.
+- **&lt;checkout_without_add_to_cart&gt;** is the probability that the Client ID will proceed to checkout.
+- **&lt;transaction&gt;** is the probability that the Client ID will finalize the transaction.
 
 Sample request using Postman:
 
