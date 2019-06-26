@@ -35,7 +35,7 @@ Once a JWT has been retrieved using the `/authorize` endpoint, you can make requ
 
 | Headers | Success | Error |
 | --- | --- | --- |
-| `Authorization:<token>` | `{prediction:`<br/>`  {client_id: <client_id>, shopping_stages: { all_visits: <all_visits>, product_view: <product_view>, add_to_cart: <add_to_cart>, checkout_with_add_to_cart: <checkout_with_add_to_cart>, checkout_without_add_to_cart: <checkout_without_add_to_cart>, transaction: <transaction>}},`<br/>`status: 1}` | `{status:0, error:"Error message"}`
+| `Authorization:<token>` | `{prediction:`<br/>`  {client_id: <client_id>, shopping_stages: { all_visits: <prob>, product_view: <prob>, add_to_cart: <prob>, checkout_with_add_to_cart: <prob>, checkout_without_add_to_cart: <prob>, transaction: <prob>}},`<br/>`status: 1}` | `{status:0, error:"Error message"}`
 
 In the above table:
 
