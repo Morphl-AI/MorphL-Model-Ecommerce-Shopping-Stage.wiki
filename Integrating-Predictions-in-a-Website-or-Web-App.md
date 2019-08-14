@@ -70,6 +70,6 @@ The script parameters are:
 
 * `gaCustomDimension` = Google Analytics custom dimension that tracks the shopping stage value at the session level. The default value is `dimensionX` and should be replaced with the actual dimension name after creating it from the Google Analytics admin panel. For more details, see the `Google Analytics Settings` section below.
 
-
+### Google Analytics Settings
 
 
