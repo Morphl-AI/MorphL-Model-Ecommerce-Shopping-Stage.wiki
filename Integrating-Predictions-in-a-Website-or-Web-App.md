@@ -52,6 +52,10 @@ The anatomy of the sample script is as follows:
 
 * It uses 2 pop-ups for call to action. The pop-ups implementation is not added in the script, they are triggered by adding hash parameters in the URL. The values of the hash parameters can be set using the `popupNameMorphl` and `popupNameGeneral` properties described below.
 
+* It can be loaded in a website using [Google Tag Manager](https://tagmanager.google.com) or it can be added as a custom script directly in the sources. Below you can see the settings required for including it in GTM:
+
+![Including script in Google Tag Manager](https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-tag-manager-settings.jpg)
+
 ### Parameters
 
 The script parameters are:
@@ -92,3 +96,11 @@ Once the custom dimension has been defined, users can be segmented in the Google
 
 * Click on the pop-up:
 `ga("send", "event", "Morphl experiment", "popup_click", "1");`
+
+### Pop-up Implementation using Klaviyo
+
+As a sample implementation for the pop-ups, we can use [Klaviyo's](https://www.klaviyo.com) subscribe forms. Below you can see a screenshot with the minimal settings required for the triggering a pop-up using the `#morphl_popup_cart` hash.
+
+![Klaviyo - Trigger pop-up based on hash](https://storage.googleapis.com/morphl-docs/model-shopping-stage/klaviyo-form-sample.jpg)
+
+Klaviyo doesn't allow setting custom events from the dashboard, however these can be configured using a [custom script](https://help.klaviyo.com/hc/en-us/articles/115005077027-Configure-Google-Analytics-Goal-Tracking-for-a-Signup-Form). 
