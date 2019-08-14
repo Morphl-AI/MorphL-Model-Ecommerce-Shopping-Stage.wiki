@@ -40,7 +40,7 @@ By processing the response, we can identify the shopping stage with the highest 
 
 ## Integrating Predictions - Vanilla Javascript Sample Code
 
-As sample code, we have prepared a script that calls the MorphL API to retrieve predictions and processes the response.
+As [sample code](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/blob/feature/model-v2/integrations/get-predictions-sample-code.html), we have prepared a script that calls the MorphL API to retrieve predictions and processes the response.
 
 #### Overview
 
