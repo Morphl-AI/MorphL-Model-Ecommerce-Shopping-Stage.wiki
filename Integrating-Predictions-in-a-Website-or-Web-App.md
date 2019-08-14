@@ -103,31 +103,4 @@ As a sample implementation for the pop-ups, we can use [Klaviyo's](https://www.k
 
 ![Klaviyo - Trigger pop-up based on hash](https://storage.googleapis.com/morphl-docs/model-shopping-stage/klaviyo-form-sample.jpg)
 
-Klaviyo doesn't allow setting custom events from the dashboard, however these can be configured using a [custom script](https://help.klaviyo.com/hc/en-us/articles/115005077027-Configure-Google-Analytics-Goal-Tracking-for-a-Signup-Form):
-
-```
-// Additional tracking for events related to the popup opening or closing
-  window.addEventListener("klaviyoForms", function(e) {
-    // if (e.detail.type == "submit") {
-    //   ga("send", "event", "Morphl experiment", "popup_submit", window.location.hash);
-    // }
-    if (ga !== null) {
-      if (e.detail.type == "open" || e.detail.type == "embedOpen") {
-        ga(
-          "send",
-          "event",
-          "Morphl experiment",
-          "popup_open",
-          window.location.hash
-        );
-      }
-
-      if (e.detail.type == "close") {
-        ga("send", "event", "Morphl experiment", "popup_close", "1");
-
-        // Disable popup if it was dismissed by the user
-        morphlPredictions.disablePopup();
-      }
-    }
-  });
-```
+Klaviyo doesn't allow setting custom events from the dashboard, however these can be configured using a [custom script](https://help.klaviyo.com/hc/en-us/articles/115005077027-Configure-Google-Analytics-Goal-Tracking-for-a-Signup-Form).
