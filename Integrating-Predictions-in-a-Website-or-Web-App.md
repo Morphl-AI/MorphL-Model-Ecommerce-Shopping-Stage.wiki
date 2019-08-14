@@ -72,4 +72,23 @@ The script parameters are:
 
 ### Google Analytics Settings
 
+1) The predictions are retrieved from the MorphL API by sending the client id as a parameter. The client id is retrieved from the `_ga` cookie, which is set by the Google Analytics script.
 
+2) For tracking the client id's shopping stage, we use a custom dimension. This must be created from the Google Analytics admin panel:
+
+![Google Analytics - Custom Dimension Settings](https://storage.googleapis.com/morphl-docs/model-shopping-stage/custom-dimension-prediction.jpg)
+
+Once the custom dimension has been defined, users can be segmented in the Google Analytics dashboard:
+
+![Google Analytics - Segmentation by shopping stage](https://storage.googleapis.com/morphl-docs/model-shopping-stage/segmentation.jpg)
+
+3) For tracking the user's interactions with the pop-up, we recommend using custom events. These should be set from the pop-up implementation code. At the minimum, we recommend creating the following events:
+
+* Open pop-up:
+`ga("send", "event", "Morphl experiment", "popup_open", "1");`
+
+* Close pop-up:
+`ga("send", "event", "Morphl experiment", "popup_close", "1");`
+
+* Click on the pop-up:
+`ga("send", "event", "Morphl experiment", "popup_click", "1");`
