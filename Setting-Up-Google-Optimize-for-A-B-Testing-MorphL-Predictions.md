@@ -72,3 +72,7 @@ After you're done with the above settings, follow [this guide](https://github.co
 ### Step 8: Verify Installation
 
 In the Optimize experience page, click the `Run Diagnostics` button from the `Settings` area to verify your setup.
+
+### Step 9: Start Experiment
+
+Start the experiment by pressing the `Start` button.
