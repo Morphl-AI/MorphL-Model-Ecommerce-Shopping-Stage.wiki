@@ -1,0 +1,26 @@
+This section describes how to implement Google Optimize for A/B testing the MorphL predictions integration. 
+
+## Prerequisites
+Add the MorphL script from Google Tag Manager, as described in the [Integrating Predictions - Vanilla Javascript Sample Code](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Integrating-Predictions-in-a-Website-or-Web-App) guide.
+
+Set the ... attribute to the following value: ...
+
+## Implementing via Google Tag Manager
+
+### Step 1: Create and Configure Optimize Account
+
+1. Go to: [https://optimize.google.com/](https://optimize.google.com/) and create a new account
+1. Add a new container
+1. Click Install Optimize and copy your Optimize container ID
+
+### Step 2: Create Google Optimize tag inside Google Tag Manager
+
+Next you’ll need to head over to Google Tag Manager > Create New Tag > Select Google Optimize tag type (it’s a built in tag).
+
+Then take your Google Optimize container ID you copied in the previous step and paste into your tag settings here:
+
+... 
+
+You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to true in one of the Fields to Set settings here:
+
+...
