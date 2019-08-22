@@ -13,14 +13,16 @@ Set the ... attribute to the following value: ...
 1. Add a new container
 1. Click Install Optimize and copy your Optimize container ID
 
+![Creating Google Optimize Tag](https://storage.googleapis.com/morphl-docs/model-shopping-stage/optimize-container-id.png)
+
 ### Step 2: Create Google Optimize tag inside Google Tag Manager
 
 Next you’ll need to head over to Google Tag Manager > Create New Tag > Select Google Optimize tag type (it’s a built in tag).
 
 Then take your Google Optimize container ID you copied in the previous step and paste into your tag settings here:
 
-... 
+![Add Google Optimize Tag in GTM](https://storage.googleapis.com/morphl-docs/model-shopping-stage/optimize-tag.png)
 
 You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to true in one of the Fields to Set settings here:
 
-...
+![Allow Linker](https://storage.googleapis.com/morphl-docs/model-shopping-stage/allowlinker-true.png)
