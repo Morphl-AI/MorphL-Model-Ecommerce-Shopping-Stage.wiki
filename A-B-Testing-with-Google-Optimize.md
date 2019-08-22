@@ -57,11 +57,19 @@ Set the ... attribute to the following value: ...
 
 <img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-container-id.png" alt="Google Optimize - Link Google Analytics" width="700">
 
+### Step 5: Set Objectives
+
+...
+
+### Step 6: Target Returning Users
+
+...
+
 ## 2. Implementing via Google Tag Manager
 
 ### Step 1: Create Google Optimize tag inside Google Tag Manager
 
-Next you'll need to head over to Google Tag Manager > Create New Tag > Select Google Optimize tag type (it’s a built in tag).
+Next you'll need to head over to Google Tag Manager > `Tags` > `New`. Select Google Optimize tag type (it’s a built in tag).
 
 Then take your Google Optimize container ID you copied in the previous step and paste into your tag settings here:
 
