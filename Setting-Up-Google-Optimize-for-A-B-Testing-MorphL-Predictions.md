@@ -57,7 +57,9 @@ Add the MorphL script from Google Tag Manager, as described in [this guide](http
 
 ### Step 5: Set Objectives
 
-...
+From the `Measurement and Objectives` section, click `Add Experiment Objective`. Choose your primary objective for the A/B test, for example a goal from Google Analytics.
+
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-objective.png" alt="Google Optimize - Add Primary Objective" width="500">
 
 ### Step 6: Target Returning Users
 
