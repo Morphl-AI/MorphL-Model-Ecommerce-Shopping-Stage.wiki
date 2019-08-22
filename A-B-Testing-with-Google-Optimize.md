@@ -73,12 +73,12 @@ Next you'll need to head over to Google Tag Manager > `Tags` > `New`. Select Goo
 
 Then take your Google Optimize container ID you copied in the previous step and paste into your tag settings here:
 
-![Add Google Optimize Tag in GTM](https://storage.googleapis.com/morphl-docs/model-shopping-stage/optimize-tag.png)
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-tag.png" alt="Google Tag Manager - Add Optimize Tag" width="700">
 
 ### Step 2: Edit your Google Analytics variable
 
 You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to `true` in one of the `Fields to Set` settings here:
 
-![Allow Linker](https://storage.googleapis.com/morphl-docs/model-shopping-stage/allowlinker-true.png)
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/allowlinker-true.png" alt="Google Tag Manager - Edit Google Analytics variable" width="700">
 
 Save your GTM settings and publish them.
