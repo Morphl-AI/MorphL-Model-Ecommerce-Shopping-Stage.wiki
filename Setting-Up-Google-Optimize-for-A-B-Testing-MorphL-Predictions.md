@@ -1,7 +1,16 @@
 This section describes how to create an A/B test on Google Optimize for MorphL predictions integration. 
 
 ## Prerequisites
-Add the MorphL script from Google Tag Manager, as described in [this guide](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Configure-MorphL-Predictions-Script-in-Tag-Manager). In your `Custom HTML` tag, set the ... attribute to the following value: ...
+Add the MorphL script from Google Tag Manager, as described in [this guide](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Configure-MorphL-Predictions-Script-in-Tag-Manager). In your `Custom HTML` tag, set the `optimizeSettings` attribute to the following value:
+
+```
+this.optimizeSettings = {
+    enabled: true,
+    selector: "body",
+    attribute: "data-morphl-assisted",
+    value: 1
+};
+```
 
 ## Configure A/B test on Google Optimize
 
