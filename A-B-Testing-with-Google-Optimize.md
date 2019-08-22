@@ -23,7 +23,25 @@ Set the ... attribute to the following value: ...
 
 ### Step 3: Add Optimize Variants
 
+1. Add new variant. The `Original` will be added automatically.
 
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-variant-step1.png" alt="Google Optimize - Add Variant" width="600">
+
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-variant-step2.png" alt="Google Optimize - Add Variant" width="500">
+
+1. Edit your variant
+
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-variant-step3.png" alt="Google Optimize - Edit Variant" width="500">
+
+1. Click the square button in the top left corner. Enter `body` as the `Element Selector` and choose `Attribute` from the drop down menu.
+
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-variant-step4.png" alt="Google Optimize - Choose Element Selector" width="700">
+
+1. In the pop-up window, set the `Attribute as `data-morphl-assisted` and the `Value` as `1`.
+
+<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-optimize-setup/optimize-variant-step5.png" alt="Google Optimize - Set Attribute Value" width="500">
+
+1. Click the `Save` button in the top right corner to save your settings. Click the `Done` button to exit the variant edit window.
 
 ### Step 4: Link Google Analytics
 
