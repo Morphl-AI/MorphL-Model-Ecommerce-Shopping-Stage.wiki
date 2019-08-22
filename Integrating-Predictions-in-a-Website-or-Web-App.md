@@ -52,9 +52,7 @@ The anatomy of the sample script is as follows:
 
 * It uses 2 pop-ups for call to action. The pop-ups implementation is not added in the script, they are triggered by adding hash parameters in the URL. The values of the hash parameters can be set using the `popupNameMorphl` and `popupNameGeneral` properties described below.
 
-* It can be loaded in a website using [Google Tag Manager](https://tagmanager.google.com) or it can be added as a custom script directly in the sources. Below you can see the settings required for including it in GTM:
-
-![Including script in Google Tag Manager](https://storage.googleapis.com/morphl-docs/model-shopping-stage/google-tag-manager-settings.jpg)
+* It can be loaded in a website using [Google Tag Manager](https://tagmanager.google.com) or it can be added as a custom script directly in the source. Follow [this guide](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Configure-MorphL-Predictions-Script-in-Tag-Manager) to include it from GTM.
 
 ### Parameters
 
