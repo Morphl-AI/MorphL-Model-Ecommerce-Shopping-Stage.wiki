@@ -67,7 +67,7 @@ Set the ... attribute to the following value: ...
 
 ## 2. Implementing via Google Tag Manager
 
-### Step 1: Create Google Optimize tag inside Google Tag Manager
+### Step 1: Add Optimize Tag
 
 Next you'll need to head over to Google Tag Manager > `Tags` > `New`. Select Google Optimize tag type (it’s a built in tag).
 
@@ -75,8 +75,10 @@ Then take your Google Optimize container ID you copied in the previous step and 
 
 ![Add Google Optimize Tag in GTM](https://storage.googleapis.com/morphl-docs/model-shopping-stage/optimize-tag.png)
 
-You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to true in one of the Fields to Set settings here:
+### Step 2: Edit your Google Analytics variable
+
+You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to `true` in one of the `Fields to Set` settings here:
 
 ![Allow Linker](https://storage.googleapis.com/morphl-docs/model-shopping-stage/allowlinker-true.png)
 
-
+Save your GTM settings and publish them.
