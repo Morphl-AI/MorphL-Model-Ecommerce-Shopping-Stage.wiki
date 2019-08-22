@@ -26,3 +26,10 @@ Then take your Google Optimize container ID you copied in the previous step and 
 You will also need to select a Google Analytics variable to assign to the tag. Please be sure that you have `allowLinker` set to true in one of the Fields to Set settings here:
 
 ![Allow Linker](https://storage.googleapis.com/morphl-docs/model-shopping-stage/allowlinker-true.png)
+
+### Step 3: Create Variations
+
+
+### Step 4: Set Variant 1 Target
+
+
