@@ -94,11 +94,3 @@ Once the custom dimension has been defined, users can be segmented in the Google
 
 * Click on the pop-up:
 `ga("send", "event", "Morphl experiment", "popup_click", "1");`
-
-### Pop-up Implementation using Klaviyo
-
-As a sample implementation for the pop-ups, we can use [Klaviyo's](https://www.klaviyo.com) subscribe forms. Below you can see a screenshot with the minimal settings required for the triggering a pop-up using the `#morphl_popup_cart` hash.
-
-![Klaviyo - Trigger pop-up based on hash](https://storage.googleapis.com/morphl-docs/model-shopping-stage/klaviyo-form-sample.jpg)
-
-Klaviyo doesn't allow setting custom events from the dashboard, however these can be configured using a [custom script](https://help.klaviyo.com/hc/en-us/articles/115005077027-Configure-Google-Analytics-Goal-Tracking-for-a-Signup-Form).
