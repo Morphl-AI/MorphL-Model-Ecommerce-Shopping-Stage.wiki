@@ -4,7 +4,7 @@ This document describes the Tag Manager settings that are required for **integra
 1. Sign in to Tag Manager and select an account.
 1. Click `Tags > New`.
 1. Click `Tag Configuration` > `Custom HTML`.
-1. Copy & paste your [MorphL script sample](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/blob/feature/model-v2/integrations/get-predictions-sample-code.html).
+1. Copy & paste your [MorphL script sample](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/blob/master/integrations/get-predictions-sample-code.html).
 1. Add your settings in the script, as described in the [Integrating Predictions - Vanilla Javascript Sample Code](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Integrating-Predictions-in-a-Website-or-Web-App) section.
 1. Click `Save` and save the tag without triggers.
 
