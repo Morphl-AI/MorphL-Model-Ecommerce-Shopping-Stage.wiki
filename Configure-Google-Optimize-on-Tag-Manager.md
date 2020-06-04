@@ -9,7 +9,7 @@ Once your [Google Optimize container has been created](https://github.com/Morphl
 1. Select a `Google Analytics Settings` variable.
 1. Click `Save` and save the tag without triggers.
 
-<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/tag-manager/tag-manager-optimize-tag.png" alt="GTM - Add Optimize tag" width="600" />
+<img src="https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/tag-manager/tag-manager-optimize-tag.png" alt="GTM - Add Optimize tag" width="600" />
 
 ### Step 2: Trigger Optimize tag
 
@@ -19,4 +19,4 @@ Once your [Google Optimize container has been created](https://github.com/Morphl
 1. Configure the Optimize tag to fire once per page, then save it.
 1. Publish your Tag Manager container for the changes to take effect.
 
-<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/tag-manager/tag-manager-optimize-trigger.png" alt="GTM - Trigger Optimize tag" width="600" />
+<img src="https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/tag-manager/tag-manager-optimize-trigger.png" alt="GTM - Trigger Optimize tag" width="600" />
