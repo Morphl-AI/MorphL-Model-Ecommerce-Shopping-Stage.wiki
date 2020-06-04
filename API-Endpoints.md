@@ -23,7 +23,7 @@ Once you have retrieved the API key & secret, you can make a request to authenti
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-shopping-stage/api-authorize.jpg)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/api-authorize.jpg)
 
 ### 2) Retrieving Predictions 
 
@@ -50,4 +50,4 @@ In the above table:
 
 Sample request using Postman:
 
-![](https://storage.googleapis.com/morphl-docs/model-shopping-stage/api-get-prediction.jpg)
+![](https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/api-get-prediction.jpg)
