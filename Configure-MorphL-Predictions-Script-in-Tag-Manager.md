@@ -8,7 +8,7 @@ This document describes the Tag Manager settings that are required for **integra
 1. Add your settings in the script, as described in the [Integrating Predictions - Vanilla Javascript Sample Code](https://github.com/Morphl-AI/MorphL-Model-Ecommerce-Shopping-Stage/wiki/Integrating-Predictions-in-a-Website-or-Web-App) section.
 1. Click `Save` and save the tag without triggers.
 
-<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/tag-manager/tag-manager-script-tag.png" alt="GTM - Create script tag" width="600" />
+<img src="https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/tag-manager/tag-manager-script-tag.png" alt="GTM - Create script tag" width="600" />
 
 ### Step 2: Trigger tag
 
@@ -18,4 +18,4 @@ This document describes the Tag Manager settings that are required for **integra
 1. Configure the tag to fire once per page, then save it.
 1. Publish your Tag Manager container for the changes to take effect.
 
-<img src="https://storage.googleapis.com/morphl-docs/model-shopping-stage/tag-manager/tag-manager-script-trigger.png" alt="GTM - Trigger script tag" width="600" />
+<img src="https://storage.googleapis.com/morphl-docs-community-edition/model-shopping-stage/tag-manager/tag-manager-script-trigger.png" alt="GTM - Trigger script tag" width="600" />
